@@ -1,2 +1,2 @@
 Since the unit structure would be a pain to layout each time, there is a custom composition available to mission makers.
-You can find the composition files [here]()
+You can find the composition files in the releases attached as a binary [here](https://github.com/14aag/mission_template/releases)
