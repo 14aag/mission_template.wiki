@@ -8,3 +8,5 @@ C:\Users\%USERPROFILE%\Documents\Arma 3 - Other Profiles\SGT%20B%2e%20Wayne\comp
 ```
 
 Obviously the `SGT%20B%2e%20Wayne` would actually just be your profile.
+
+Reload the editor if it's already open, and the composition should be available under `unit compositions > custom`
