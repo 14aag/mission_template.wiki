@@ -1,1 +1,1 @@
-This repository is the template for the 14 AAG Missions. It provides various scripts/modules to provide a mission makers with a suitable base to draw from. It also allows for other unit required functions and logic.
+This repository is the template for the 14 AAG Missions. It provides various scripts/modules to provide mission makers with a suitable base to draw from. It also allows for other unit required functions and logic.
