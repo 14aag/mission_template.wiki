@@ -20,7 +20,7 @@ The below goes into your `XEH_preInit.sqf` file.
 	efn_common_fnc_door = {
 		params ["_door", "_target", "_direction", "_enterText", "_targetText"];
 		_door addAction ["USE DOOR", efn_common_fnc_doorAction, [_target, _direction, _enterText, _targetText], 5, true, true, "", "", 3];
-		};`
+	};`
 
 You then add this to the `init` of target objects of your choice. this = the selected object, target = variable name of where you want to teleport, 275 = the compass direction you end up facing, Entering/Building = the text that will display when teleporting. 
 
