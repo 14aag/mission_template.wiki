@@ -2,6 +2,7 @@ Door teleport.
 This allows you to create a point of entry and exit allowing the players to teleport back and forth on any object in arma (Can be buggy with some due to centre point). Can be used for tunnel entrances or entry to buildings that would otherwise not have access etc. 
 
 The below goes into your XEH_preInit.sqf file.
+
 `efn_common_fnc_teleport = {
     params ["_target", "_direction"];
     player setPosASL (getPosASL _target);
