@@ -4,11 +4,11 @@ There are a few things of note when it comes to the respawn and persistence syst
 ### Description file setup
 In the description file you’ll find a few lines of settings that you can change depending on the settings you want to use. Firstly of note is the following lines:
 
-`respawn = 3;`  
-`respawnDelay = 5;`  
-`respawnVehicleDelay = 30;`  
-`respawnTemplates[] = {"Base"};`  
-`respawnOnStart = 0;`  
+    respawn = 3;  
+    respawnDelay = 5;
+    respawnVehicleDelay = 30;
+    respawnTemplates[] = {"Base"};
+    respawnOnStart = 0;
 These correspond with the actual ARMA settings for respawns. You can check the [Arma Wiki](https://tinyurl.com/y6uwyu8l) for most of what the settings mean. Keep these if you don’t directly understand what they mean and what they do. 
 
 Then for the persistence scripts that are running. All the lines that start with efn_persistence have to do with our persistence and respawn systems. To start:
