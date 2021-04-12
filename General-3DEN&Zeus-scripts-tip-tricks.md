@@ -11,3 +11,6 @@ You know how sometimes a vehicle you just had AI go into in Zeus just does not m
     if (effectiveCommander _vehicle != leader group effectiveCommander _vehicle) then {
         [group effectiveCommander _vehicle, effectiveCommander _vehicle] remoteExec ["selectLeader", effectiveCommander _vehicle];
     };
+
+### Adding Cargo space to Vehicle ZEUS.
+Add `[_this, 20] call ace_cargo_fnc_setSpace` in Zeus to the vehicle execute box. And pres OK. The 20 in the example code is the amount of spaces. Setting it to -1 removes the cargo completely.
