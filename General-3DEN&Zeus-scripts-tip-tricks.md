@@ -21,8 +21,8 @@ You can create a zone that disables all weapons in 3DEN and there is a module in
 [High Res picture](https://i.imgur.com/FwP73Wh.png ). You have to put the following lines in the following boxes. 
 
 Trigger: Expression 
-Condition: `vehicle ace_player in thisList;` 
-On Activation: `[true] call efn_common_dnc_safeZone;` 
-On Deactivation: `[false] call efn_common_dnc_safeZone;`
+Condition: `vehicle ace_player in thisList;`  
+On Activation: `[true] call efn_common_dnc_safeZone;`  
+On Deactivation: `[false] call efn_common_dnc_safeZone;` 
 
 
