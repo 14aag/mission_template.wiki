@@ -14,3 +14,15 @@ You know how sometimes a vehicle you just had AI go into in Zeus just does not m
 
 ### Adding Cargo space to Vehicle ZEUS.
 Add `[_this, 20] call ace_cargo_fnc_setSpace` in Zeus to the vehicle execute box. And pres OK. The 20 in the example code is the amount of spaces. Setting it to -1 removes the cargo completely.
+
+### No fire zone in 3DEN
+You can create a zone that disables all weapons in 3DEN and there is a module in ZEUS that disables all weapons cross mission. In Eden you put down a trigger and fill it in as the below picture implies.
+
+[High Res picture](https://i.imgur.com/FwP73Wh.png ). You have to put the following lines in the following boxes. 
+
+Trigger: Expression 
+Condition: `vehicle ace_player in thisList;` 
+On Activation: `[true] call efn_common_dnc_safeZone;` 
+On Deactivation: `[false] call efn_common_dnc_safeZone;`
+
+
