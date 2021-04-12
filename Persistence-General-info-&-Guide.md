@@ -13,19 +13,19 @@ These correspond with the actual ARMA settings for respawns. You can check the [
 
 Then for the persistence scripts that are running. All the lines that start with efn_persistence have to do with our persistence and respawn systems. To start:
 
-`efn_persistence_savePlayerLoadout = 1;`  
-`efn_persistence_savePlayerPosition = 1;`   
-`efn_persistence_serverRestart = 1;`  
-`efn_persistence_excludeZeus = 0;`  
+    efn_persistence_savePlayerLoadout = 1;
+    efn_persistence_savePlayerPosition = 1;
+    efn_persistence_serverRestart = 1;
+    efn_persistence_excludeZeus = 0;
 These lines are about player inventory (Loadout) and Map position. Leave them alone for the most part as they are the thing that prevents players from respawning back at the starting area when they have disconnects or crashes and instead puts them back near their teams when they reconnect to the server. The exludezeus excludes persistence things placed during a mission by Zeus if 0 is changed to 1.
 
-`efn_respawn_enabled = 1;`  
-`efn_respawn_ticketCount = 12;`  
-`efn_respawn_timer = 175;`  
-`efn_respawn_minDistance = 0;`  
+    efn_respawn_enabled = 1;
+    efn_respawn_ticketCount = 12;
+    efn_respawn_timer = 175;
+    efn_respawn_minDistance = 0;
 
-`efn_respawn_tentCooldown = 0;`  
-`efn_respawn_outOfTicketsRemove = 1;`  
+    efn_respawn_tentCooldown = 0;
+    efn_respawn_outOfTicketsRemove = 1;
 
 These lines correspond with the respawn system that is in place. You are recommended to change these to fit your needs on a mission to mission basis. These are the default settings that will suit most fun ops as well as other side operations not held on the main operation days. 
 
