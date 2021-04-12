@@ -64,3 +64,18 @@ this setVariable `["efn_persistence_excluded", true];`
 Player persistence is very easy to manage from an editor and Zeus perspective. See the below 2 subjects that tie directly into it and the respawn system for most of the finer details. Upon player logoff or disconnection the players location is saved as well as it’s complete inventory. This is done on a 2D plane. If the player disconnects while in a helicopter or other vehicle the player will respawn back at the original spawn location.
 
 As a backup to the automatic save state there is a manual module in Zeus for it as well, reference the warning and rules. Incase the built in one breaks for #Arma reasons.
+
+### RESPAWN Automatic assignment in EDEN.
+In EDEN you can add to the group INIT the following code to have the group leader automatically receive the option to place down respawns on mission start.
+
+this setVariable `["leader_name", "some_unique_name"];`  
+A thing to note is that the only change you need to make is to the “some_unique_name” to match your fireteam or unit group name in question.
+
+
+### Enable and Disable Respawn tents in ZEUS.
+Works on training map and ‘should’ work during normal campaigns. You can do this by finding the Execute Code module under Development Tools. Set it to Local.
+
+Disable respawn tent: `["efn_respawn_set_mode", 0] call CBA_fnc_globalEvent`  
+Enable respawn tent: `["efn_respawn_set_mode", 1] call CBA_fnc_globalEvent`  
+Zeus controlled respawn: `["efn_respawn_set_mode", 2] call CBA_fnc_globalEvent`  
+
