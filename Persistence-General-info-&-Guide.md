@@ -16,7 +16,8 @@ Then for the persistence scripts that are running. All the lines that start with
 `efn_persistence_savePlayerLoadout = 1;`  
 `efn_persistence_savePlayerPosition = 1;`   
 `efn_persistence_serverRestart = 1;`  
-These lines are about player inventory (Loadout) and Map position. Leave them alone for the most part as they are the thing that prevents players from respawning back at the starting area when they have disconnects or crashes and instead puts them back near their teams when they reconnect to the server.
+`efn_persistence_excludeZeus = 0;`  
+These lines are about player inventory (Loadout) and Map position. Leave them alone for the most part as they are the thing that prevents players from respawning back at the starting area when they have disconnects or crashes and instead puts them back near their teams when they reconnect to the server. The exludezeus excludes persistence things placed during a mission by Zeus if 0 is changed to 1.
 
 `efn_respawn_enabled = 1;`  
 `efn_respawn_ticketCount = 12;`  
