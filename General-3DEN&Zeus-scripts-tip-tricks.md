@@ -4,3 +4,10 @@ In this post I am gathering all sorts of tricks and tips of things you can do in
 When in Zeus run local code: `{ east revealMine _x } forEach allMines` This will reveal the mines to everyone on the side that you list. The sides are: **east** for OPFOR, **west** for BLUFOR, **independent** for INDFOR and **civilian** for Civilians.  
 
 A little side-note about mines at the time of writing: APERS Bounding mines cannot be disarmed, refer to using normal APERS mines if you want players to be able to disarm them.
+
+### Vehicles stop responding to orders.
+You know how sometimes a vehicle you just had AI go into in Zeus just does not move? Well it’s because the slot that needs the group leader does not have a group leader in it. The following code will attempt to fix that.
+
+    if (effectiveCommander _vehicle != leader group effectiveCommander _vehicle) then {
+        [group effectiveCommander _vehicle, effectiveCommander _vehicle] remoteExec ["selectLeader", effectiveCommander _vehicle];
+    };
