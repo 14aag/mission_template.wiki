@@ -1,6 +1,9 @@
 ### PERSISTENCE & RESPAWN
 There are a few things of note when it comes to the respawn and persistence systems we have running in our operations. Especially when it comes to the setup and usage. Underneath you’ll find both the description file setup and the various options you have in 3DEN and Zeus. 
 
+### Respawn Bags
+We work with respawn bags, each bag has a set number of tickets (see below for setup) and can be placed where you want it as the leader of your group in Arma. 
+
 ### Description file setup
 In the description file you’ll find a few lines of settings that you can change depending on the settings you want to use. Firstly of note is the following lines:
 
