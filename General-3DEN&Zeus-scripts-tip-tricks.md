@@ -25,4 +25,7 @@ Condition: `vehicle ace_player in thisList;`
 On Activation: `[true] call efn_common_dnc_safeZone;`  
 On Deactivation: `[false] call efn_common_dnc_safeZone;` 
 
+### Group names in 3DEN
+Add NAME@GROUPNAME to the leader of a group and it’ll show up that way in the selection screen. Group names from 3DEN itself do not transfer.
+The first one you spawn is at the top of the list. The order is in the order you add them to the group leader.
 
