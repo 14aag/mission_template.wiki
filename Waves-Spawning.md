@@ -1,3 +1,6 @@
+### Note
+Place down a trigger. A logic per wave you want to create, then sync the group leaders of each group of AI to the logic.
+
 ### Register wave - Belongs to logic
 
 `[this, "uniquewavename"] call efn_wave_fnc_registerWave;`
@@ -19,4 +22,3 @@ The last `true` means the waves loop or if `false` they end.
 Triggers must be repeatable. 
 
 ### Notes
-Make sure to sync the group leaders to the trigger, otherwise this won't work.
