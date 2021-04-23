@@ -17,3 +17,6 @@ The last `true` means the waves loop or if `false` they end.
 `["uniquename"] call efn_wave_fnc_stop;`
 
 Triggers must be repeatable. 
+
+### Notes
+Make sure to sync the group leaders to the trigger, otherwise this won't work.
