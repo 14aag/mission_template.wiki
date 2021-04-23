@@ -6,6 +6,8 @@
 
 `["uniquename", ["uniquewavename", "uniquewavename2"], { _alive < _strength }, 60, true] call efn_wave_fnc_createWaveConfiguration;`
 
+The last `true` means the waves loop or if `false` they end.
+
 ### Start wave - Belongs in trigger On Activation
 
 `["uniquename"] call efn_wave_fnc_start;`
