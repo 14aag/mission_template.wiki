@@ -1,5 +1,5 @@
 ### Note
-Place down a trigger. A logic per wave you want to create, then sync the group leaders of each group of AI to the logic.
+Place down a trigger. A logic per wave you want to create, then sync the group leaders of each group of AI you want to be a part of that wave to the logic. You have to pre-plan the waypoints of each group in order to have them move, otherwise, they will spawn but not act.
 
 ### Register wave - Belongs to logic
 
