@@ -1,5 +1,5 @@
 ### How to use the Wave system
-Place down a trigger. You'll want this trigger to be where your players will be defending or somewhere out the way so you as a Zeus can trigger them. Place down a Logic Module for each wave you want to create. Sync the group leaders of each group of AI you want to be a part of that wave to the logic module. You have to pre-plan the waypoints of each group in order to have them move, otherwise, they will spawn but not act. You'll end up with something like this:
+Place down a trigger. You'll want this trigger to be where your players will be defending or somewhere out the way so you as a Zeus can trigger them. Place down a Logic Module for each wave you want to create. Sync the group leaders of each group of AI you want to be a part of that wave to the logic module. You have to pre-plan the waypoints of each group in order to have them move, otherwise, they will spawn but not act. Now don't worry, the units get removed at mission initialisation but in 3DEN you'll end up with something like this:
 
 ![](https://i.imgur.com/CdOtsd7.png)
 
