@@ -24,10 +24,11 @@ Per standard `{ _alive < _strength }` is set up so that when the first AI in the
 
 ### Trigger setup
 
-Tick Repeatable to be on.   
-Belongs in trigger On Activation`["uniquename"] call efn_wave_fnc_start;`   
-Belongs in trigger On Deactivation `["uniquename"] call efn_wave_fnc_stop;`   
+Tick **Repeatable** to be on.   
+Tick **Server Only** to be on.   
+Put the following in **On Activation** `["uniquename"] call efn_wave_fnc_start;`   
+Put the following in **On Deactivation** `["uniquename"] call efn_wave_fnc_stop;`   
 
-In the below example of the Trigger setup it set up to be triggered by players due to Blufor already being in the area, it is also set up with an timer when the waves are supposed to start. The timer technically does not need to fill in in both Min, Mid, and Max but I don't like leaving things to chance.
+In the below example of the Trigger setup is set up to be triggered by players due to Blufor already being in the area, it is also set up with a timer when the waves are supposed to start. The timer technically does not need to fill in in both Min, Mid, and Max but I don't like leaving things to chance. In this instance Coundown was chosen due to the attack starting whether or not players are in the trigger are when the time runs out. If you have areas the players can drive/fly through you'd want to use timeout instead as that'll require players to be in that area through the time you have set.
 
-![](https://i.imgur.com/Sx87FEZ.png)
+![](https://i.imgur.com/cPAHnzV.png)
