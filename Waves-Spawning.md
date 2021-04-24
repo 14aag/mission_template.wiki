@@ -10,9 +10,11 @@ Now for where stuff needs to go and what it is.
 `[this, "uniquewavename"] call efn_wave_fnc_registerWave;`
 Make sure to call the uniquewavename something you can recognize later. For easy reference on the map in 3DEN you can give the logic module a variable name. That way when you hover over the logic on the 3DEN map you see what wave it is.
 
-### Create wave configuration - Belongs in XEHPostInit
+### Create wave configuration - Belongs in XEH_PostInit
 
 `["uniquename", ["uniquewavename", "uniquewavename2"], { _alive < _strength }, 60, true] call efn_wave_fnc_createWaveConfiguration;`
+
+You'll find this file in the mission template. It's the XEH_PostInit in the root folder, so do -not- change the XEH_PostInit in the efn > waves folder.
 
 If you are going to use multiple wave triggers make sure to name `uniquename` something you can recognize later. Fill out the `["uniquewavename", "uniquewavename2"]` with all the waves you want to be a part of the setup trigger area. You can list waves multiple times if you want so the following example is possible: `["wave1", "wave1", "wave2", "wave3", "wave1"]`.   
 
