@@ -72,7 +72,7 @@ As a backup to the automatic save state there is a manual module in Zeus for it 
 ### RESPAWN Automatic assignment in EDEN.
 In EDEN you can add to the group INIT the following code to have the group leader automatically receive the option to place down respawns on mission start.
 
-this setVariable `["leader_name", "some_unique_name"];`  
+`this setVariable ["leader_name", "some_unique_name"];`  
 A thing to note is that the only change you need to make is to the “some_unique_name” to match your fireteam or unit group name in question.
 
 
