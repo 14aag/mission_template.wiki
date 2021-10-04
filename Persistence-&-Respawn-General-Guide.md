@@ -62,7 +62,7 @@ Make sure to -NOT- name them vehicle_xxx with xxx being numbers or letters. Spec
 Same setup as for Crates for the rest, remove in mission = respawn next time you load the map on original location. Inventory, damage state and location are saved. ACE Storage is -NOT- so players must unload their cargo first before they log off.
 
 If you do not want the vehicle to be persistent. Then add the following line to the Init field in 3DEN:
-this setVariable `["efn_persistence_excluded", true];` 
+`this setVariable ["efn_persistence_excluded", true];` 
 
 ### Player persistence
 Player persistence is very easy to manage from an editor and Zeus perspective. See the below 2 subjects that tie directly into it and the respawn system for most of the finer details. Upon player logoff or disconnection the players location is saved as well as it’s complete inventory. This is done on a 2D plane. If the player disconnects while in a helicopter or other vehicle the player will respawn back at the original spawn location.
