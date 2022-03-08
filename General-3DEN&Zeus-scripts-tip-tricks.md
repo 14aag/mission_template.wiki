@@ -22,8 +22,8 @@ You can create a zone that disables all weapons in 3DEN and there is a module in
 
 Trigger: Expression 
 Condition: `vehicle ace_player in thisList;`  
-On Activation: `[true] call efn_common_dnc_safeZone;`  
-On Deactivation: `[false] call efn_common_dnc_safeZone;` 
+On Activation: `[true] call efn_common_fnc_safeZone;`  
+On Deactivation: `[false] call efn_common_fnc_safeZone;` 
 
 ### Group names in 3DEN
 Add NAME@GROUPNAME to the leader of a group and it’ll show up that way in the selection screen. Group names from 3DEN itself do not transfer.
