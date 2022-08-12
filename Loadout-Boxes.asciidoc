@@ -1,3 +1,5 @@
+Info dump, will format later
+
 [this, "name", "loadout_name", ["uniform", "facewear"]] call efn_inventory_fnc_initLoadoutBox;
 
 in item init (doesn't actually have to be a box...)
@@ -10,4 +12,9 @@ loadout_name is name of a .txt file in loadouts (without the .txt) that contains
 ![image](https://user-images.githubusercontent.com/55322180/184407849-1cbef84b-1f0f-4d0f-92d8-65db88c95d7d.png)
 
 ![image](https://user-images.githubusercontent.com/55322180/184407734-4a635318-7b22-4b0e-a376-50b11d96c1ef.png)
+
+![image](https://user-images.githubusercontent.com/55322180/184408435-26bc418a-38f8-48e4-a16a-31ca9e5d565d.png)
+
+
+
 
