@@ -33,7 +33,7 @@ In the below example of the Trigger setup is set up to be triggered by players d
 
 ![](https://i.imgur.com/cPAHnzV.png)
 
-In the trigger Transformation section you can change the 'C' as in below the below example to make sure helicopters or fixed wing don't accidentally activate the trigger. This should allow a helicopter team to provide active intel for example. Players do need to be made aware that if they utilize helicopters or drones for ahead scouting that they will come out deceived as the wave will not spawn.
+In the trigger Transformation section you can change the `C` as in below the below example to make sure helicopters or fixed wing don't accidentally activate the trigger. This should allow a helicopter team to provide active intel for example. Players do need to be made aware that if they utilize helicopters or drones for ahead scouting that they will come out deceived as the wave will not spawn.
 
 ![](https://i.imgur.com/UfFLsrd.png)
 
