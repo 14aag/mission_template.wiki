@@ -1,4 +1,4 @@
-### How to use the Wave system
+## How to use the Wave system
 Place down a trigger. You'll want this trigger to be where your players will be defending or somewhere out the way so you as a Zeus can trigger them. Place down a Logic Module for each wave you want to create. Sync the group leaders of each group of AI you want to be a part of that wave to the logic module. You have to pre-plan the waypoints of each group in order to have them move, otherwise, they will spawn but not act. Now don't worry, the units get removed at mission initialisation but in 3DEN you'll end up with something like this:
 
 ![](https://i.imgur.com/CdOtsd7.png)
@@ -33,20 +33,20 @@ In the below example of the Trigger setup is set up to be triggered by players d
 
 ![](https://i.imgur.com/cPAHnzV.png)
 
-### Intergrating LAMBS
+## Intergrating LAMBS
 When using the wave system it is best to use the LAMBS danger code rather then waypoints and modules. Both can fail you in the case of spawning in units, especially when done repeatedly. Therfor it is better to use code in the group Inits. With all of these I don't go over the full lenght of options. For that information you can go to: https://github.com/nk3nny/LambsDanger/wiki/waypoints
 
-## Patrols
+### Patrols
 Example: `[this, this, 250, 4] call lambs_wp_fnc_taskPatrol;`
 The first 2 This mentions are for the group. The second this the location of the patrol, this could also be a array more on that below. The 250 in the example is the patrol range, beware that the number x2 is the range in actual meters. So the example is 250 and thus 500 meters. The 4 is the amount of waypoints that you like to see.
 
-## Garrisons
+### Garrisons
 Example: `[this, this, 5] call lambs_wp_fnc_taskGarrison;`
 I'd recommend to use the Garrison code in combination with the Garrison module from ZEI and then paste the above code wholesale. With that combination the group will garrison the building ZEI has garrisoned them in already. Putting groups outside of the building works as well. In that case change the 5 to be the range (Remember the x2 for actual range in meters) of where they look for buildings. This is the one I'd keep the most simple to avoid headaches. 
 
-## Camps
+### Camps
 Example: `[this, getPos object, 75, [10, 10, 0, false]] call lambs_wp_fnc_taskCamp;`
 The this referes to the group it self. getPos allows you to centre the camp around a object (The object Variable name.) or a array. The 75 in the example is the area it will automaticaly patrol in and search for turrets to mount. The array that follows that is the area it camps in. The 75 and camp area being different is good as it allows you more control of the Camp behaviour, even more then the Zeus module and 3DEN module allow for.
 
-## Arrays
+### Arrays
 The area arrays you can use will always look like `[X, Y, 0, false]` for a ellipse or `[X, Y, 0, true]` for a rectangle. You can change the X and Y vallues for whatever area you'd want it to cover. In the Camps example it is a 20x20 meter ellipse as the array is `[10, 10, 0, false]`. The 2x for actual meters also applies here. I would personnaly never change the 0 as that is for angle, which in the case of areas never actually matters. For more info: https://community.bistudio.com/wiki/inArea
