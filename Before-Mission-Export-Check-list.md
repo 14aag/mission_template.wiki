@@ -2,7 +2,7 @@
 
 We'll be going over a few things you should be doing before exporting the mission if you use any of the systems we have.
 
-### 3DEN name-all-script.
+### 3DEN name-all-script
 
 The following script can be executed in 3DEN via the debug console, it will name all vehicles in 3DEN. Vehicles in Arma include turrets, vehicles and crates. This is especially useful when doing anything persistence based. Warning: Do -NOT- rename any of the vehicles and crates after having run the mission once or they will lose persistence. Reference Warnings and rules in the Persistence wiki for duplication behavior.
 
