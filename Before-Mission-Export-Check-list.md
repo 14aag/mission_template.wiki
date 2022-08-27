@@ -6,7 +6,7 @@ We'll be going over a few things you should be doing before exporting the missio
 
 The following script can be executed in 3DEN via the debug console, it will name all vehicles in 3DEN. Vehicles in Arma include turrets, vehicles and crates. This is especially useful when doing anything persistence based. Warning: Do -NOT- rename any of the vehicles and crates after having run the mission once or they will lose persistence. Reference Warnings and rules in the Persistence wiki for duplication behavior.
 
-`    _crates = vehicles select {  
+    _crates = vehicles select {  
         (_x isKindOf "ThingX") &&  
         {!(_x isKindOf "Static")} &&  
         {alive _x} &&  
@@ -32,5 +32,5 @@ The following script can be executed in 3DEN via the debug console, it will name
             private _name = format ["pvehicle_%1", _forEachIndex + _vehicleStart]; 
             _x set3DENAttribute ["Name", _name]; 
         } forEach _unnamedVehicles; 
-    };`
+    };
 
