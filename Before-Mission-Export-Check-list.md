@@ -34,3 +34,8 @@ The following script can be executed in 3DEN via the debug console, it will name
         } forEach _unnamedVehicles; 
     };
 
+### Turn on Delete when Empty
+
+In the past we've run into a problem where you can no longer spawn any groups in Zeus. This is caused to the server holding on to empty groups int he background. To help prevent this make sure to enable `Delete when Empty` in the group INIT in 3DEN on any unit groups you may have.
+
+![](https://i.imgur.com/qVdBSoA.png)
