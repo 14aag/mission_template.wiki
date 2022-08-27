@@ -1,4 +1,5 @@
-The Inventory module provides functions to setup arsenal boxes
+## Arsenal setup
+There is several things setup for the ACE arsenal via the mission template. In this wiki you can read how to use them.
 
 ### Whitelisted arsenal
 Adds ACE arsenal to the item with whitelist loaded from a file under `whitelists` directory. Add the below code to the Arsenal you want to setup and change `standard` to the whitelist you want to use.
