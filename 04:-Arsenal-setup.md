@@ -1,4 +1,3 @@
-## Arsenal setup
 There is several things setup for the ACE arsenal via the mission template. In this wiki you can read how to use them.
 
 ### Whitelisted arsenal
