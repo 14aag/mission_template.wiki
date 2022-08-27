@@ -54,3 +54,6 @@ The `this` referes to the group itself. getPos allows you to center the camp aro
 
 ### Arrays
 The area arrays you can use will always look like `[X, Y, 0, false]` for an ellipse or `[X, Y, 0, true]` for a rectangle. You can change the X and Y values for whatever area you'd want it to cover. In the Camps example it is a 20x20 meter ellipse as the array is `[10, 10, 0, false]`. The 2x for actual meters also applies here. I would personally never change the 0 as that is for angle, which in the case of areas never actually matters. For more info: https://community.bistudio.com/wiki/inArea
+
+## Notes when using this for unit automatization
+When abusing the system for automating the mission rather then using it for general play make sure to toggle off the Repeatable from the trigger. That way the wave can only trigger once.
