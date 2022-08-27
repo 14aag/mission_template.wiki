@@ -7,13 +7,13 @@ name is shown in action "Take name loadout"
 loadout_name is name of a .txt file in loadouts (without the .txt) that contains the loadout array, can also just be the array but that gets hard to edit in the editor
 ["uniform", "facewear"]list of ignored parts, any of: "uniform", "vest", "backpack", "helmet", "facewear", "binocular", "map", "gps", "radio", "compass", "watch", "nvg"
 
-![image](https://user-images.githubusercontent.com/55322180/184407572-b3fcb4a7-0868-48a9-ba77-85f74ba0c242.png)
+![](https://user-images.githubusercontent.com/55322180/184407572-b3fcb4a7-0868-48a9-ba77-85f74ba0c242.png)
 
-![image](https://user-images.githubusercontent.com/55322180/184407849-1cbef84b-1f0f-4d0f-92d8-65db88c95d7d.png)
+![](https://user-images.githubusercontent.com/55322180/184407849-1cbef84b-1f0f-4d0f-92d8-65db88c95d7d.png)
 
-![image](https://user-images.githubusercontent.com/55322180/184407734-4a635318-7b22-4b0e-a376-50b11d96c1ef.png)
+![](https://user-images.githubusercontent.com/55322180/184407734-4a635318-7b22-4b0e-a376-50b11d96c1ef.png)
 
-![image](https://user-images.githubusercontent.com/55322180/184408435-26bc418a-38f8-48e4-a16a-31ca9e5d565d.png)
+![](https://user-images.githubusercontent.com/55322180/184408435-26bc418a-38f8-48e4-a16a-31ca9e5d565d.png)
 
 
 
