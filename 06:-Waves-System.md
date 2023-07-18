@@ -1,5 +1,5 @@
 ## How to use the Wave system
-Place down a trigger. You'll want this trigger to be where your players will be defending or somewhere out the way so you as a Zeus can trigger them. Place down a Logic Module for each wave you want to create. Sync the group leaders of each group of AI you want to be a part of that wave to the logic module. You have to pre-plan the waypoints of each group in order to have them move, otherwise, they will spawn but not act. Now don't worry, the units get removed at mission initialisation but in 3DEN you'll end up with something like this:
+Place down a trigger. You'll want this trigger to be where your players will be defending or somewhere out the way so you as a Zeus can trigger them. Place down a Logic Module for each wave you want to create. Sync the group leaders of each group of AI you want to be a part of that wave to the logic module. You have to pre-plan the waypoints of each group in order to have them move, otherwise, they will spawn but not act. Now don't worry, the units get removed at mission initialization but in 3DEN you'll end up with something like this:
 
 ![](https://i.imgur.com/CdOtsd7.png)
 
@@ -29,7 +29,7 @@ Tick **Server Only** to be on.
 Put the following in **On Activation** `["uniquename"] call efn_wave_fnc_start;`   
 Put the following in **On Deactivation** `["uniquename"] call efn_wave_fnc_stop;`   
 
-In the below example of the Trigger setup is set up to be triggered by players due to Blufor already being in the area, it is also set up with a timer when the waves are supposed to start. The timer technically does not need to fill in in both Min, Mid, and Max but I don't like leaving things to chance. In this instance Coundown was chosen due to the attack starting whether or not players are in the trigger are when the time runs out. If you have areas the players can drive/fly through you'd want to use timeout instead as that'll require players to be in that area through the time you have set.
+In the below example of the Trigger setup is set up to be triggered by players due to Blufor already being in the area, it is also set up with a timer when the waves are supposed to start. The timer technically does not need to fill in in both Min, Mid, and Max but I don't like leaving things to chance. In this instance Countdown was chosen due to the attack starting whether or not players are in the trigger are when the time runs out. If you have areas the players can drive/fly through you'd want to use timeout instead as that'll require players to be in that area through the time you have set.
 
 ![](https://i.imgur.com/cPAHnzV.png)
 
@@ -50,7 +50,7 @@ I'd recommend using the Garrison code in combination with the Garrison module fr
 
 ### Camps
 Example: `[this, getPos object, 75, [10, 10, 0, false]] call lambs_wp_fnc_taskCamp;`
-The `this` referes to the group itself. getPos allows you to center the camp around an object (The object Variable name.) or a array. The 75 in the example is the area it will automatically patrol in and search for turrets to mount. The array that follows that is the area it camps in. The 75 and camp area being different is good as it allows you more control of the Camp behavior, even more than the Zeus module and 3DEN module allow for.
+The `this` refers to the group itself. getPos allows you to center the camp around an object (The object Variable name.) or a array. The 75 in the example is the area it will automatically patrol in and search for turrets to mount. The array that follows that is the area it camps in. The 75 and camp area being different is good as it allows you more control of the Camp behavior, even more than the Zeus module and 3DEN module allow for.
 
 ### Arrays
 The area arrays you can use will always look like `[X, Y, 0, false]` for an ellipse or `[X, Y, 0, true]` for a rectangle. You can change the X and Y values for whatever area you'd want it to cover. In the Camps example it is a 20x20 meter ellipse as the array is `[10, 10, 0, false]`. The 2x for actual meters also applies here. I would personally never change the 0 as that is for angle, which in the case of areas never actually matters. For more info: https://community.bistudio.com/wiki/inArea
