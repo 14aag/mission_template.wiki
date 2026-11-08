@@ -1,6 +1,6 @@
 Add AI Skill level for morale.
 
-````sqf`
+```sqf`
 `private _emsLevelAction = ["efn_zeus_emsLevel", "Extended Morale"] call zen_context_menu_fnc_createAction;`
 `private _emsLevelVeryLowAction = ["efn_zeus_emsLevelLow", "Very Low", "",`
                                     `{{_x setVariable ["skillLevel", "VLOW", true];} forEach _groups;},`
@@ -24,4 +24,4 @@ Add AI Skill level for morale.
 `[_emsLevelNormalAction, ["efn_zeus_emsLevel"], 0] call zen_context_menu_fnc_addAction;`
 `[_emsLevelHighAction, ["efn_zeus_emsLevel"], 0] call zen_context_menu_fnc_addAction;`
 `[_emsLevelVeryHighAction, ["efn_zeus_emsLevel"], 0] call zen_context_menu_fnc_addAction;`
-`````
+```
